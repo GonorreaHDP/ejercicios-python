@@ -16,7 +16,6 @@ def amigos(a, b):
         return False
 
 
-# Suma de divisores propios para cada número de 0 a LIMITE (rápido para 1.000.000)
 suma_div = [0] * (LIMITE + 1)
 for divisor in range(1, LIMITE // 2 + 1):
     for multiplo in range(divisor * 2, LIMITE + 1, divisor):
